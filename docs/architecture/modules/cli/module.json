@@ -1,0 +1,12 @@
+{
+  "title": "jev-bookmarks CLI and runner",
+  "owner": "Isabel",
+  "botId": "bot-2e8ca15c",
+  "scope": "CLI entry, settings, paths, phonebook lookup, TypeSafe client, and task runner.",
+  "provides": ["jev-bookmarks CLI"],
+  "uses": [
+    { "module": "browser", "port": "browser & harness launcher" },
+    { "module": "install", "port": "install/uninstall/native-host setup" }
+  ],
+  "source": ["src/jev_bookmarks/cli.py", "src/jev_bookmarks/runner.py", "src/jev_bookmarks/settings.py", "src/jev_bookmarks/paths.py", "src/jev_bookmarks/phonebook.py", "src/jev_bookmarks/typesafe.py"]
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Cross-OS browser and harness launcher",
+  "owner": "Isabel",
+  "botId": "bot-2e8ca15c",
+  "scope": "Launches browsers and AI harnesses across macOS, Windows, and Linux.",
+  "provides": ["browser & harness launcher"],
+  "uses": [
+    { "module": "native-host", "port": "Chrome native messaging bridge" }
+  ],
+  "source": ["src/jev_bookmarks/browser.py", "src/jev_bookmarks/harnesses/", "src/jev_bookmarks/platforms/"]
+}

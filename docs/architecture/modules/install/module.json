@@ -1,0 +1,9 @@
+{
+  "title": "Installer and native-host registration",
+  "owner": "Isabel",
+  "botId": "bot-2e8ca15c",
+  "scope": "Installs and registers native messaging manifests across OSes.",
+  "provides": ["install/uninstall/native-host setup"],
+  "uses": [],
+  "source": ["src/jev_bookmarks/install.py"]
+}
