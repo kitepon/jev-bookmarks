@@ -1,0 +1,9 @@
+{
+  "title": "Chrome bookmark and history extension",
+  "owner": "Isabel",
+  "botId": "bot-2e8ca15c",
+  "scope": "Chrome extension communicating with the native messaging host.",
+  "provides": ["Chrome bookmark/history extension"],
+  "uses": [],
+  "source": ["extension/"]
+}

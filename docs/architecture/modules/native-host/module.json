@@ -1,0 +1,11 @@
+{
+  "title": "Chrome native messaging host",
+  "owner": "Isabel",
+  "botId": "bot-2e8ca15c",
+  "scope": "Native messaging bridge and history bridge between CLI and Chrome extension.",
+  "provides": ["Chrome native messaging bridge"],
+  "uses": [
+    { "module": "extension", "port": "Chrome bookmark/history extension" }
+  ],
+  "source": ["src/jev_bookmarks/native_host.py", "src/jev_bookmarks/history_bridge.py", "bin/"]
+}
