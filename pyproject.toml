@@ -8,7 +8,7 @@ dependencies = [
   "filelock>=3.32.7,<5",
   "httpx[http2]>=0.28,<1",
   # 上流 browser-use/jev-ultrafast に私たちの修正（UTF-8での読み込みなど）が入るまで、フォークの確認済みの版を使う。
-  "jev-ultrafast @ git+https://github.com/quolu/jev-ultrafast.git@179ff5c8ab152ab8fe9741c83e87b37dc80972e4",
+  "jev-ultrafast @ git+https://github.com/quolu/jev-ultrafast.git@fa1c90fa344f6e364ade9becd44643f90a021a4f",
   "websockets>=15,<16",
 ]
 
